@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/Game Idea Presentation/","noteIcon":"","created":"2026-09-18T22:54:33.426-05:00","updated":"2026-10-06T20:58:03.602-05:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/Game Idea Presentation/","noteIcon":"","created":"2026-09-18T22:54:33.426-05:00","updated":"2026-12-01T21:05:12.035-06:00","dg-note-properties":{}}
 ---
 
 
@@ -15,9 +15,9 @@ Ideas
 
 Task Ideas
 - Easy Tasks
-	- Button Press (2its)
-	- Switch Flip (2its)
-	- Move Block/Crate (3-4its)
+	- Button Press (2pts)
+	- Switch Flip (2pts)
+	- Move Block/Crate (3-4pts)
 - Harder Tasks
 	- Operation
 		- Its just operation

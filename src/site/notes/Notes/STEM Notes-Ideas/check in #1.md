@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/check in #1/","noteIcon":"","created":"2026-09-23T17:02:52.312-05:00","updated":"2026-10-30T21:51:48.424-05:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/check in #1/","noteIcon":"","created":"2026-09-23T17:02:52.312-05:00","updated":"2026-12-01T20:55:28.344-06:00","dg-note-properties":{}}
 ---
 
 

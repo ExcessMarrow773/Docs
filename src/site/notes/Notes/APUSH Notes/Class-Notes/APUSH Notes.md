@@ -3,22 +3,22 @@
 ---
 
 - ## Quarter One
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/8-13-26\|8-13-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/8-14-26\|8-14-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/8-18-26\|8-18-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/8-20-26\|8-20-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/8-25-26\|8-25-26]]
+	- [[Notes/APUSH Notes/Class-Notes/8-13-26\|8-13-26]]
+	- [[Notes/APUSH Notes/Class-Notes/8-14-26\|8-14-26]]
+	- [[Notes/APUSH Notes/Class-Notes/8-18-26\|8-18-26]]
+	- [[Notes/APUSH Notes/Class-Notes/8-20-26\|8-20-26]]
+	- [[Notes/APUSH Notes/Class-Notes/8-25-26\|8-25-26]]
 
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-1-26\|9-1-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-3-26\|9-3-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-8-26\|9-8-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-10-26\|9-10-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-15-26\|9-15-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-17-26\|9-17-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-22-26\|9-22-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-24-26\|9-24-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/9-29-26\|9-29-26]]
-	- [[Notes/APUSH Notes/Class-Notes/Quarter 1/10-1-26\|10-1-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-1-26\|9-1-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-3-26\|9-3-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-8-26\|9-8-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-10-26\|9-10-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-15-26\|9-15-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-17-26\|9-17-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-22-26\|9-22-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-24-26\|9-24-26]]
+	- [[Notes/APUSH Notes/Class-Notes/9-29-26\|9-29-26]]
+	- [[Notes/APUSH Notes/Class-Notes/10-1-26\|10-1-26]]
 
 - ## Quarter Two
 	- [[Notes/APUSH Notes/Class-Notes/Quarter 2/10-20-26\|10-20-26]]
