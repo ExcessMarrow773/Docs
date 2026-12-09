@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-08T18:08:18.832-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-08T18:10:07.044-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -25,8 +25,7 @@
 
 - [ ] FA 2.5B: Douglass Analysis
 	 - <small>On side table</small>
-	
-	[Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50677?module_item_id=229371)
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50677?module_item_id=229371)
 
 
 ## In progress
