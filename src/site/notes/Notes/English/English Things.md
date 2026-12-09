@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-11-09T23:09:31.815-06:00","updated":"2026-12-08T20:11:38.840-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-11-09T23:09:31.815-06:00","updated":"2026-12-08T20:33:31.584-06:00","dg-note-properties":{}}
 ---
 
 [[Notes/English/L1.1B Classwork_ Maybe Tomorrow\|L1.1B Classwork_ Maybe Tomorrow]]
@@ -36,21 +36,17 @@
 | :----------------------------------------- | :-------------------------------------------------------------------------- |
 | Topic: The Effects of *Marbury v. Madison* | The correct answer is `D` because I forgot that judicial review was a thing |
 
-| \# 12                                                  | I answered ***A***                                             |
-| :----------------------------------------------------- | :------------------------------------------------------------- |
-| Topic: *The economy in the south before the civil war* | The correct answer is `C` because OR why your answer was wrong |
+| \# 12                                                | I answered ***A***                                                                                               |
+| :--------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------- |
+| Topic: The economy in the south before the civil war | The correct answer is `C` since the south started industrializing *after* they lost the resources from the north |
 
-| \# 14 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
+| \# 15                                   | I answered ***A***                                             |
+| :-------------------------------------- | :------------------------------------------------------------- |
+| Topic: Major purpose's of the amendment | The correct answer is `B` because OR why your answer was wrong |
 
-| \# 15 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
-
-| \# 16 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
+| \# 16                         | I answered ***C***                                             |
+| :---------------------------- | :------------------------------------------------------------- |
+| Topic: Jackson's Veto Message | The correct answer is `a` because OR why your answer was wrong |
 
 Need more space? Keep following this format on the back of this page\!
 

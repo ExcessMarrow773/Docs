@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-08T18:15:10.329-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-08T20:34:56.703-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -39,7 +39,7 @@
 	 - [Google Assignment](https://docs.google.com/document/d/1lGcdcCZXitc2iOQfLESqr1OggDq7B0wyItW9KuEBWnA/edit?tab=t.0)
 
 
-## DONE!
+## DONE & SUBMITTED!
 
 
 
