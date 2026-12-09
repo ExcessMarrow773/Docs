@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-11-09T23:09:31.815-06:00","updated":"2026-12-08T18:22:10.276-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-11-09T23:09:31.815-06:00","updated":"2026-12-08T20:11:38.840-06:00","dg-note-properties":{}}
 ---
 
 [[Notes/English/L1.1B Classwork_ Maybe Tomorrow\|L1.1B Classwork_ Maybe Tomorrow]]
@@ -24,21 +24,21 @@
 | :------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
 | Topic: Addams' ideas about women | The correct answer is `A`. My answer was wrong because the text quite literally is called "*Why Women Should Vote*". |
 
-| \# 6                             | I answered ***B***                                            |
-| :------------------------------- | :------------------------------------------------------------ |
-| Topic: *This question was about* | The correct answer is `` because OR why your answer was wrong |
+| \# 6                                              | I answered ***B***                                             |
+| :------------------------------------------------ | :------------------------------------------------------------- |
+| Topic: Historians studying *this* about the 1800s | The correct answer is `D` because OR why your answer was wrong |
 
-| \# 7 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
+| \# 7                                | I answered ***A***                                                                                                  |
+| :---------------------------------- | :------------------------------------------------------------------------------------------------------------------ |
+| Topic: Henry Clay's American System | The correct answer is `B` because you need a way to transport any and all goods made by the increased manufacturing |
 
-| \# 10 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
+| \# 10                                      | I answered ***C***                                                          |
+| :----------------------------------------- | :-------------------------------------------------------------------------- |
+| Topic: The Effects of *Marbury v. Madison* | The correct answer is `D` because I forgot that judicial review was a thing |
 
-| \# 12 | I answered \_\_\_\_\_ |
-| :---- | :---- |
-| Topic: *This question was about* | The correct answer is \_\_\_\_\_ because OR why your answer was wrong |
+| \# 12                                                  | I answered ***A***                                             |
+| :----------------------------------------------------- | :------------------------------------------------------------- |
+| Topic: *The economy in the south before the civil war* | The correct answer is `C` because OR why your answer was wrong |
 
 | \# 14 | I answered \_\_\_\_\_ |
 | :---- | :---- |
