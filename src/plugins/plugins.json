@@ -126,7 +126,11 @@
         "src/plugins/webmention-endpoint/garden-plugin.json",
         "src/plugins/webmention-endpoint/screenshot.png",
         "src/plugins/webmention-endpoint/templates/endpoint.njk"
-      ]
+      ],
+      "settings": {
+        "domain": "docs.atticusfw.dev",
+        "relMe": ""
+      }
     }
   }
 }
