@@ -112,6 +112,21 @@
         "src/plugins/light-dark-mode/templates/head.njk",
         "src/plugins/light-dark-mode/tests/themeModes.test.cjs"
       ]
+    },
+    "webmention-endpoint": {
+      "repo": "bodster7/garden-plugin-webmention-endpoint",
+      "installedVersion": "1.1.0",
+      "installedRef": "v1.1.0",
+      "installedAt": "2026-12-11T04:29:16.099Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/webmention-endpoint/LICENSE",
+        "src/plugins/webmention-endpoint/README.md",
+        "src/plugins/webmention-endpoint/SPEC.md",
+        "src/plugins/webmention-endpoint/garden-plugin.json",
+        "src/plugins/webmention-endpoint/screenshot.png",
+        "src/plugins/webmention-endpoint/templates/endpoint.njk"
+      ]
     }
   }
 }
