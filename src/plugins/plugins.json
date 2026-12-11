@@ -117,7 +117,7 @@
       "repo": "bodster7/garden-plugin-webmention-endpoint",
       "installedVersion": "1.1.0",
       "installedRef": "v1.1.0",
-      "installedAt": "2026-12-11T04:29:16.099Z",
+      "installedAt": "2026-12-11T04:34:31.045Z",
       "enabled": true,
       "files": [
         "src/plugins/webmention-endpoint/LICENSE",
