@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Homework/UNIT_Period 6/","noteIcon":"","created":"2026-09-23T17:27:58.772-05:00","updated":"2026-12-01T21:05:09.318-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Homework/UNIT_Period 6/","noteIcon":"","created":"2026-09-23T17:27:58.772-05:00","updated":"2026-12-10T18:10:42.371-06:00","dg-note-properties":{}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/Welcome file/","noteIcon":"","created":"2026-09-18T22:54:04.860-05:00","updated":"2026-12-01T20:56:02.726-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/Welcome file/","noteIcon":"","created":"2026-09-18T22:54:04.860-05:00","updated":"2026-12-10T17:55:55.273-06:00","dg-note-properties":{}}
 ---
 
 

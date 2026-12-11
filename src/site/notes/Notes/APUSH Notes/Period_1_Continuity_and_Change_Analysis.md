@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Period_1_Continuity_and_Change_Analysis/","noteIcon":"","created":"2026-09-18T22:54:32.885-05:00","updated":"2026-12-01T21:05:01.012-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Period_1_Continuity_and_Change_Analysis/","noteIcon":"","created":"2026-09-18T22:54:32.885-05:00","updated":"2026-12-10T18:10:33.243-06:00","dg-note-properties":{}}
 ---
 
 

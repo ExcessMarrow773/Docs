@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/Game Idea Presentation/","noteIcon":"","created":"2026-09-18T22:54:33.426-05:00","updated":"2026-12-01T21:05:12.035-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/STEM Notes-Ideas/Game Idea Presentation/","noteIcon":"","created":"2026-09-18T22:54:33.426-05:00","updated":"2026-12-10T18:10:50.406-06:00","dg-note-properties":{}}
 ---
 
 

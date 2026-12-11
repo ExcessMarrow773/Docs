@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Homework/UNIT_Period 3/","noteIcon":"","created":"2026-09-23T17:03:35.333-05:00","updated":"2026-12-01T21:03:55.523-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Homework/UNIT_Period 3/","noteIcon":"","created":"2026-09-23T17:03:35.333-05:00","updated":"2026-12-10T18:09:05.514-06:00","dg-note-properties":{}}
 ---
 
 
@@ -183,7 +183,7 @@
 	- **Economic Pressure**
 		- Boycotts against British imports were the best way to protest the new taxes
 		- became fashionable to not buy anything British
-		- Instaid of buying it from Britain, colonial women would just make it himself!
+		- Instaid of buying it from Britain, colonial women would just make it themself!
 	- **Declaratory Act: 1766**
 		- Grenville was replaced with another prime minister, and Parliament voted to repeal the Stamp Act, once the news reached the colonies, people rejoiced!
 		- They failed to notice that they had replaced it with this act, which let them make taxes and laws for whatever reason
