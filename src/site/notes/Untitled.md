@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Untitled/","noteIcon":"","created":"2026-12-08T17:30:50.768-06:00","updated":"2026-12-10T17:33:07.138-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Untitled/","noteIcon":"","created":"2026-12-08T17:30:50.768-06:00","updated":"2026-12-10T22:06:48.496-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -7,12 +7,6 @@
 
 - [ ] Document 1
 	 - John C. Calhoun, statement adopted by a south Carolina state convention
-- [ ] Document 2
-	 - Fredrick Dougass, formerly enslaved Afican American abolitionist, "What to the Slave is the Fourth of July," speach, 1852
-- [ ] Document 3
-	 - *Evening Journal*, New York Newspaper article, 1854
-- [ ] Document 6
-	 - Abraham Linkon, speech delivered in Springfield, Illinois, 1858
 
 
 ## 1
@@ -23,6 +17,9 @@
 
 ## 2
 
+- [ ] Document 6
+	 - Abraham Lincoln, speech delivered in Springfield, Illinois, 1858
+	 - At some point, we will become all free, or all slave states
 
 
 ## 3
@@ -34,6 +31,12 @@
 
 ## 4
 
+- [ ] Document 2
+	 - Fredrick Dougass, formerly enslaved Afican American abolitionist, "What to the Slave is the Fourth of July," speech, 1852
+	 - This is not our day, not yet
+- [ ] Document 3
+	 - *Evening Journal*, New York Newspaper article, 1854
+	 - WE WILL ABOLISH SLAVERY
 
 
 
