@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-09T20:19:00.350-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Untitled Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-10T20:02:15.591-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -34,10 +34,11 @@
 
 ## DONE & SUBMITTED!
 
-- [ ] APUSH Period 4 Test Corrections
+**Complete**
+- [x] APUSH Period 4 Test Corrections
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1695/assignments/51070)
 	 - [Google Assignment](https://docs.google.com/document/d/1lGcdcCZXitc2iOQfLESqr1OggDq7B0wyItW9KuEBWnA/edit?tab=t.0)
-- [ ] Declaration of Sentiments
+- [x] Declaration of Sentiments
 	
 	
 	 - <small>On side table, right side</small>
