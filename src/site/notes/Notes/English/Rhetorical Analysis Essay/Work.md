@@ -1,6 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:46:53.384-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:49:16.022-06:00","dg-note-properties":{}}
 ---
+
+> [!Test]
+>  - **Write an essay explaining how the speaker uses rhetoric to accomplish their purpose. In your essay you MUST summarize their argument, identify some rhetorical strategies they use, give specific examples of those rhetorical strategies in action, and explain how those strategies connected to their argument and/or the rhetorical situation. You MAY choose to critically evaluate the effectiveness of their rhetoric and/or argument, but you must justify this critique with evidence.**
 
 # Intro
 
@@ -33,7 +36,6 @@
 - **Example B**
   - *"And my reaction is to pay honor to those shoulders of people who use their pens to roll over boulders so I might have a mountain of hope on which to stand so that I might understand the power of telling stories that matter no matter what."*
   - ... specifically *" . . .people who use their pens to roll over boulders so I might have a mountain of hope on which to stand . . ."*, which is not only imagery, but also an allusion to "the pen is mightier than the sword"
-- 
 
 
 - **Connection**
