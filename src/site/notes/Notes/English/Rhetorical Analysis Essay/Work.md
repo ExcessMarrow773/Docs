@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:19:13.711-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:19:37.517-06:00","dg-note-properties":{}}
 ---
 
 # Intro
@@ -16,7 +16,7 @@
 - **Topic**: How the author uses Rhetorical Questions and why  
 - **Example A**
   - *”I have two questions for you. One, whose shoulders do you stand on, and two, what do you stand for?”* 
-  - At the beginning of the speech, Gorman uses these rhetorical questions to make the reader engage with the text, and to ask themselves these questions; letting her 
+  - At the beginning of the speech, Gorman uses these rhetorical questions to make the reader engage with the text, and to ask themselves these questions; letting her answer them herself later in the text
 - **Example B**
   - *”What was the point of trying not to mumble these thoughts in my head if everything's already been said before?”*  
 - **Connection**
