@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:33:07.079-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T15:46:53.384-06:00","dg-note-properties":{}}
 ---
 
 # Intro
@@ -32,7 +32,10 @@
   - With paragraph eight, Gorman uses imagery to explain her stand on how *political* art is.
 - **Example B**
   - *"And my reaction is to pay honor to those shoulders of people who use their pens to roll over boulders so I might have a mountain of hope on which to stand so that I might understand the power of telling stories that matter no matter what."*
-  - 
+  - ... specifically *" . . .people who use their pens to roll over boulders so I might have a mountain of hope on which to stand . . ."*, which is not only imagery, but also an allusion to "the pen is mightier than the sword"
+- 
+
+
 - **Connection**
   - Connect to **P16**
     - *"The truth is no one's ever told my story in the way I would tell it as the daughter of Black writers who are descended from freedom fighters who broke their chains and changed the world."*
