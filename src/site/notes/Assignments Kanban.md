@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-10T22:37:21.476-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-13T10:58:40.340-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -15,7 +15,6 @@
 ## Have and can submit
 
 - [ ] FA 2.5B: Douglass Analysis
-	 - <small>On side table</small>
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50677?module_item_id=229371)
 
 
