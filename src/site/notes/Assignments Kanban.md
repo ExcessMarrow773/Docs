@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-13T10:58:40.340-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-13T11:50:48.471-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -20,9 +20,6 @@
 
 ## In progress
 
-- [ ] English Essay
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50700?module_item_id=229412)
-	 - [Google Docs](https://docs.google.com/document/d/1KxZwFevD1a8USqto0b8RePwX6h1WiiNZe08oteswCag/edit?tab=t.0#heading=h.b2rqy5sgdbeo)
 
 
 ## DONE & SUBMITTED!
@@ -37,6 +34,9 @@
 	 - <small>On side table, right side</small>
 	 - <small>Phisical Submission</small>
 	 - <small>Canvas assignment not found?</small>
+- [x] English Essay
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50700?module_item_id=229412)
+	 - [Google Docs](https://docs.google.com/document/d/1KxZwFevD1a8USqto0b8RePwX6h1WiiNZe08oteswCag/edit?tab=t.0#heading=h.b2rqy5sgdbeo)
 - [x] APUSH Period 3 Test Corrections
 	
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1695/assignments/50597)
