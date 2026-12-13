@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T22:23:19.885-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T22:29:49.500-06:00","dg-note-properties":{}}
 ---
 
 # Intro
@@ -43,7 +43,10 @@
   - *" . . .in these three sentences that go I am the daughter of Black writers who are descended from freedom fighters who broke their chains and changed the world."*
 - **Example B**
   - *"I celebrate and call their names all the same. These people who seem like they were just born to be bold."* She goes on to list black authors, poets, teachers, and even her mother; a middle school English teacher. 
-
+- **Connection**
+	- 
+  **Actual**
+	- She uses Allusion when she talks about her legacy, in paragraph two, she answers her rhetorical questions from paragraph one, *" . . .in these three sentences that go I am the daughter of Black writers who are descended from freedom fighters who broke their chains and changed the world."*, and uses it here, in paragraph fifteen, to refrence these amazing people, who  *"I celebrate and call their names all the same. These people who seem like they were just born to be bold."* She goes on to list black authors, poets, teachers, and even her mother; a middle school English teacher. 
 # Conclusion
 - **Context**
 	- why speech continues to be relevant
@@ -60,5 +63,5 @@
 	- Evaluation
 	- Wrote about some of this on the notecards
 - **Actual**
-- In the area of "All art is political", Amanda Gormon is unable to convince me, and she doesent need to, as it isnt a major point of her speech. But when she is convincing me that *poetry* is political, I am thoroughly convinced. Because she is able to provide reasoning that is still relevent today, such as this, from paragraph eleven: *" . . .Poetry is political because it's preoccupied with people. If you look at history, notice that tyrants often go after the poets and the creatives first. They burn books. They try to get rid of poetry and the language arts because they're terrified of them."*. This ties into the book bans, and the curriculum censorship, and the media outlets pushing the big flashy-lights things, and not the things that actualy need to be shared. All this said, Amanda Gormon has a lot of history with telling peoples stories, and now telling her story. 
+	- In the area of "All art is political", Amanda Gormon is unable to convince me, and she doesent need to, as it isnt a major point of her speech. But when she is convincing me that *poetry* is political, I am thoroughly convinced. Because she is able to provide reasoning that is still relevent today, such as this, from paragraph eleven: *" . . .Poetry is political because it's preoccupied with people. If you look at history, notice that tyrants often go after the poets and the creatives first. They burn books. They try to get rid of poetry and the language arts because they're terrified of them."*. This ties into the book bans, and the curriculum censorship, and the media outlets pushing the big flashy-lights things, and not the things that actualy need to be shared. All this said, Amanda Gormon has a lot of history with telling peoples stories, and now telling her story. 
 	
