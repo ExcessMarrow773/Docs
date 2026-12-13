@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T22:29:49.500-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Work/","noteIcon":"","created":"2026-12-12T14:57:01.475-06:00","updated":"2026-12-12T22:30:58.425-06:00","dg-note-properties":{}}
 ---
 
 # Intro
@@ -45,8 +45,8 @@
   - *"I celebrate and call their names all the same. These people who seem like they were just born to be bold."* She goes on to list black authors, poets, teachers, and even her mother; a middle school English teacher. 
 - **Connection**
 	- 
-  **Actual**
-	- She uses Allusion when she talks about her legacy, in paragraph two, she answers her rhetorical questions from paragraph one, *" . . .in these three sentences that go I am the daughter of Black writers who are descended from freedom fighters who broke their chains and changed the world."*, and uses it here, in paragraph fifteen, to refrence these amazing people, who  *"I celebrate and call their names all the same. These people who seem like they were just born to be bold."* She goes on to list black authors, poets, teachers, and even her mother; a middle school English teacher. 
+ - **Actual**
+	- She uses Allusion when she talks about her legacy, in paragraph two, she answers her rhetorical questions from paragraph one, *" . . .in these three sentences that go I am the daughter of Black writers who are descended from freedom fighters who broke their chains and changed the world."*, and uses it here, in paragraph fifteen, to refrence these amazing people, who were able to tell peoples stories, as well as their own. *"I celebrate and call their names all the same. These people who seem like they were just born to be bold."* She goes on to list black authors, poets, teachers, and even her mother; a middle school English teacher. 
 # Conclusion
 - **Context**
 	- why speech continues to be relevant
