@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T16:43:44.750-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T18:15:41.083-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -20,16 +20,6 @@
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50684)
 
 
-## Work On (Biology)
-
-- [ ] FA7 PHASE 2 Greenhouse Design
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/50844)
-- [ ] SA 3. CHECKPOINT 3 Final Models (L19
-	 - [Canvas)](https://crosstownhigh.instructure.com/courses/1679/assignments/50476)
-- [ ] R. From Observation to Application
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/51061)
-
-
 ## Work On (APUSH)
 
 - [ ] PREP. HW#11: Test Prep!
@@ -42,6 +32,12 @@
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1672/assignments/50263)
 
 
+## Work On (Misc.)
+
+- [ ] Final Check-In (Independent Projects)
+	 - [Slides](https://docs.google.com/presentation/d/1czEgyx0nQsm-vhIM3M3fDZr7KUI9jAJp8pZhtTEn8qo/edit?slide=id.p1#slide=id.p1)
+
+
 ## In progress
 
 
@@ -49,6 +45,10 @@
 ## DONE & SUBMITTED!
 
 **Complete**
+- [x] FA7 PHASE 2 Greenhouse Design
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/50844)
+- [x] SA 3. CHECKPOINT 3 Final Models (L19
+	 - [Canvas)](https://crosstownhigh.instructure.com/courses/1679/assignments/50476)
 
 
 ***
@@ -73,4 +73,6 @@
 	 - [Google Assignment](https://docs.google.com/document/d/1yHhqAFohJr4VuN_iMNviugVzt6aYWUMyMSw_XR91kXs/edit?tab=t.0)
 - [x] APUSH Causes of the Civil War DBQ
 	 - Physical Submission
+- [ ] R. From Observation to Application
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/51061)
 
