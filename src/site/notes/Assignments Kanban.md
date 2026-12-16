@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T20:34:44.626-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T20:54:27.985-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -16,12 +16,6 @@
 - [ ] FA 2.6: Contemporary Speech Annotation
 - [ ] FA BC2D: Little Women chap 19-23
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50684)
-
-
-## Work On (APUSH)
-
-- [ ] PREP. HW#11: Test Prep!
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1695/assignments/50897)
 
 
 ## Work On (Math)

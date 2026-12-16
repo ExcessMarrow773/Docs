@@ -1,10 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/English Things 1/","noteIcon":"","created":"2026-12-15T20:27:35.204-06:00","updated":"2026-12-15T20:31:58.819-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/English Things 1/","noteIcon":"","created":"2026-12-15T20:27:35.204-06:00","updated":"2026-12-15T20:53:39.182-06:00","dg-note-properties":{}}
 ---
 
-> [!quote]
-> ## Choice #7
-> What, to the American slave, is your Fourth of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelly to which he is the constant victim. To him, your celebration is a sham; your boasted liberty, an unholy license; your national greatness, swelling vanity; your sounds of rejoicing are empty and heartless; your denunciations of tyrants, brass fronted impudence; your shouts of liberty and equality, hollow mockery; your prayers and hymns, your sermons and thanksgivings, with all your religious parade, and solemnity, are, to him, mere bombast, fraud, deception, impiety, and hypocrisy—a thin veil to cover up crimes which would disgrace a nation of savages. There is not a nation on the earth guilty of practices, more shocking and bloody, than are the people of these United States, at this very hour.
-
-
-In this excerpt Douglas uses amplification to make the audience realize the actuality of the Fourth of July, as he argues it is a holiday which mocks the American slave. “To him, your celebration is a sham; your boasted liberty, an unholy license; your national greatness, swelling vanity; your sounds of rejoicing are empty and heartless; your denunciations of tyrants, brass fronted impudence; your shouts of liberty and equality, hollow mockery; your prayers and hymns, your sermons and thanksgivings, with all your religious parade, and solemnity, are, to him, mere bombast, fraud, deception, impiety, and hypocrisy—a thin veil to cover up crimes which would disgrace a nation of savages.” Twice in the second sentence, Douglas uses amplification to emphasize what examples America is mocking slaves with. The second use is highlighting what he thinks of the Fourth of July.
+The author highlights the irony that men think so highly of jobs in fields of religion, medicine, or law, but keep women away from doing them. 
+Another one of the facts submitted reflects this irony, *“He closes against her all the avenues to wealth and distinction, which he considers most honerable to himself. As a teacher of theology, medicine or law, she is not none”*. This shows 
