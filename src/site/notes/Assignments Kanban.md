@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T18:15:41.083-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T20:34:44.626-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
 
 
@@ -10,8 +10,6 @@
 
 ## Work On (English)
 
-- [ ] FA 2.5B: Douglass Analysis
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50677?module_item_id=229371)
 - [ ] FA 2.4B: Seneca Falls Analysis
 	(Declaration of Sentiments)
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50676)
@@ -47,6 +45,8 @@
 **Complete**
 - [x] FA7 PHASE 2 Greenhouse Design
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/50844)
+- [x] FA 2.5B: Douglass Analysis
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50677?module_item_id=229371)
 - [x] SA 3. CHECKPOINT 3 Final Models (L19
 	 - [Canvas)](https://crosstownhigh.instructure.com/courses/1679/assignments/50476)
 
