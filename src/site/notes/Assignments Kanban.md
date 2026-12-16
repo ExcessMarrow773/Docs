@@ -1,11 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T21:08:32.446-06:00","dg-note-properties":{"kanban-plugin":"board"}}
+{"dg-publish":true,"permalink":"/Assignments Kanban/","noteIcon":"","created":"2026-12-08T17:24:24.424-06:00","updated":"2026-12-15T21:12:09.163-06:00","dg-note-properties":{"kanban-plugin":"board"}}
 ---
-
-
-## Details
-
-- [ ] ![Pasted image 20261215162640.png](/img/user/Media/Pasted%20image%2020261215162640.png)
 
 
 ## Work On (English)
@@ -22,8 +17,6 @@
 
 ## Work On (Math)
 
-- [ ] Identify Zeros of a Polynomials Exit Ticket (FA)
-	 - [Canvas](https://crosstownhigh.instructure.com/courses/1672/assignments/50263)
 
 
 ## In progress
@@ -36,6 +29,8 @@
 - [x] FA7 PHASE 2 Greenhouse Design
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1679/assignments/50844)
 - [x] FA 2.6: Contemporary Speech Annotation
+- [x] Identify Zeros of a Polynomials Exit Ticket (FA)
+	 - [Canvas](https://crosstownhigh.instructure.com/courses/1672/assignments/50263)
 - [x] FA 2.4B: Seneca Falls Analysis
 	(Declaration of Sentiments)
 	 - [Canvas](https://crosstownhigh.instructure.com/courses/1688/assignments/50676)
