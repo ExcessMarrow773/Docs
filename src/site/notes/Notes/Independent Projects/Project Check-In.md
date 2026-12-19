@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/Independent Projects/Project Check-In/","noteIcon":"","created":"2026-11-10T21:32:56.726-06:00","updated":"2026-11-10T22:21:40.116-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/Independent Projects/Project Check-In/","noteIcon":"","created":"2026-11-11T13:35:00.153-06:00","updated":"2026-11-11T13:35:00.153-06:00","dg-note-properties":{}}
 ---
 
 [**Project Check-In** | Assignment Details](https://crosstownhigh.instructure.com/courses/1763/assignments/50891)

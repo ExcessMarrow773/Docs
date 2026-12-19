@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Soap Box/Things/","noteIcon":"","created":"2026-11-11T12:47:39.530-06:00","updated":"2026-11-12T18:04:25.642-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Soap Box/Things/","noteIcon":"","created":"2026-11-17T22:05:10.352-06:00","updated":"2026-11-17T22:05:10.352-06:00","dg-note-properties":{}}
 ---
 
 #Soap_Box #English 

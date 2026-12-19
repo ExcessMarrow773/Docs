@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Essay, but real/","noteIcon":"","created":"2026-12-12T22:31:09.608-06:00","updated":"2026-12-13T11:49:30.746-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/Rhetorical Analysis Essay/Essay, but real/","noteIcon":"","created":"2026-12-19T11:01:40.879-06:00","updated":"2026-12-19T11:01:40.879-06:00","dg-note-properties":{}}
 ---
 
 In *Using Your Voice is a Political Choice*, Amanda Gorman argues that poetry is political by showing the importance of speaking out and telling your own story, as well as explaining how that is a big part of where she comes from. The author wrote and gave this speech after protests in 2020, which had a large of amount of telling the stories of the peoples whose stories were getting harder to tell. In this speech, the author says poetry is political, in the way that it is able to connect with audiences in ways other mediums cannot, giving people hope, sharing stories, and being able to transmit an idea, or a call to do something. Through rhetorical questions, imagery, and allusion, Gorman is able to provide the listener evidence, context, and reasoning why poetry is political.

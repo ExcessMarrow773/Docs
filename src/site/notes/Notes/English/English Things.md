@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-11-09T23:09:31.815-06:00","updated":"2026-12-15T20:27:17.415-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/English Things/","noteIcon":"","created":"2026-12-19T11:01:40.879-06:00","updated":"2026-12-19T11:01:40.879-06:00","dg-note-properties":{}}
 ---
 
 > [!quote]

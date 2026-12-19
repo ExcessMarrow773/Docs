@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Class-Notes/APUSH Notes/","noteIcon":"","created":"2026-11-09T23:02:40.034-06:00","updated":"2026-11-10T20:31:01.755-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/APUSH Notes/Class-Notes/APUSH Notes/","noteIcon":"","created":"2026-11-11T13:35:00.149-06:00","updated":"2026-11-11T13:35:00.149-06:00","dg-note-properties":{}}
 ---
 
 - ## Quarter One

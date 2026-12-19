@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/English/SA 1A_ Omelas Analysis Essay/","noteIcon":"","created":"2026-09-18T22:54:07.986-05:00","updated":"2026-12-10T18:06:23.316-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/English/SA 1A_ Omelas Analysis Essay/","noteIcon":"","created":"2026-11-11T13:35:00.153-06:00","updated":"2026-11-11T13:35:00.153-06:00","dg-note-properties":{}}
 ---
 
 

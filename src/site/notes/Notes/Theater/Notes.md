@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/Theater/Notes/","noteIcon":"","created":"2026-09-18T22:54:36.662-05:00","updated":"2026-12-10T18:10:52.799-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/Theater/Notes/","noteIcon":"","created":"2026-12-19T11:01:40.883-06:00","updated":"2026-12-19T11:01:40.883-06:00","dg-note-properties":{}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/Notes/Theater/Homework/DEC 6/","noteIcon":"","created":"2026-12-07T17:51:54.981-06:00","updated":"2026-12-07T18:27:46.027-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/Notes/Theater/Homework/DEC 6/","noteIcon":"","created":"2026-12-19T11:01:40.879-06:00","updated":"2026-12-19T11:01:40.883-06:00","dg-note-properties":{}}
 ---
 
  - What do you think is going well about our rehearsal process?
